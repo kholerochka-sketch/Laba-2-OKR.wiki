@@ -8,7 +8,7 @@
   * **Frontend:** HTML5, CSS3, JavaScript (Vanilla).
   * **Backend:** C# .NET Core Web API.
   * **База даних:** MongoDB.
-  * **Управління проєктом:** Git, GitHub, Trello, Clockify, Draw.io.
+  * **Управління проєктом:** Git, GitHub, Trello, Clockify.
 
 ---
 👉 *Скористайтеся боковим меню Wiki для навігації по розділах документації.*
